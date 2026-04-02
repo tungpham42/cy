@@ -149,7 +149,6 @@ Sử dụng thông tin mới nhất từ Tavily API để đảm bảo tính ch�
           }}
         >
           <Select
-            showSearch
             placeholder="Tìm kiếm trường đại học / cao đẳng..."
             optionFilterProp="children"
             onChange={handleSchoolChange}
