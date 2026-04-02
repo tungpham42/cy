@@ -98,7 +98,7 @@ const App: React.FC = () => {
               }}
             >
               Cẩm nang học tập & sinh sống toàn diện dành riêng cho sinh viên
-              Việt Nam thế hệ 2026.
+              Việt Nam thế hệ {new Date().getFullYear()}.
             </p>
           </div>
         </header>
