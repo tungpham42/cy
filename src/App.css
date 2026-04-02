@@ -1,0 +1,152 @@
+/* App.css */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --primary: #0284c7; /* Ocean Blue */
+  --primary-hover: #0369a1;
+  --secondary: #0f172a; /* Academic Navy */
+  --bg-color: #f8fafc;
+  --surface: #ffffff;
+  --text-main: #334155;
+  --text-muted: #64748b;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Plus Jakarta Sans",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  /* Standard property */
+  overflow-wrap: break-word;
+
+  /* Fallback for older browsers */
+  word-wrap: break-word;
+}
+
+/* Animations */
+.animate-fade-in {
+  animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom Service Cards */
+.service-card {
+  background: var(--surface);
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.05),
+    0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  border-color: #bae6fd;
+}
+
+.service-card.active {
+  border-color: var(--primary);
+  background-color: #f0f9ff;
+  box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.1);
+}
+
+.service-icon {
+  font-size: 28px;
+  color: var(--primary);
+}
+
+/* Markdown Styling (Academic & Clean) */
+.markdown-wrapper {
+  color: var(--text-main);
+  line-height: 1.8;
+  font-size: 16px;
+  overflow: auto;
+}
+
+.markdown-wrapper h1,
+.markdown-wrapper h2,
+.markdown-wrapper h3 {
+  color: var(--secondary);
+  font-weight: 700;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  letter-spacing: -0.02em;
+}
+
+.markdown-wrapper h1 {
+  font-size: 1.8rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.3em;
+}
+.markdown-wrapper h2 {
+  font-size: 1.5rem;
+}
+.markdown-wrapper h3 {
+  font-size: 1.25rem;
+}
+
+.markdown-wrapper ul,
+.markdown-wrapper ol {
+  padding-left: 1.5em;
+  margin-bottom: 1.2em;
+}
+
+.markdown-wrapper li {
+  margin-bottom: 0.5em;
+}
+
+.markdown-wrapper strong {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.markdown-wrapper a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
+.wrap-link {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  word-break: break-word; /* Non-standard, but supported by some browsers for extra safety */
+  hyphens: auto;
+}
